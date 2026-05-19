@@ -1,15 +1,11 @@
-import { supabase } from "@/lib/supabase/client"
-
-export default async function Home() {
-  const { data, error } = await supabase
-    .from("test")
-    .select("*")
-
-  console.log(data)
-
+export default function HomePage() {
   return (
-    <div>
-      MercadoEmprende
-    </div>
+    <main className="flex min-h-screen items-center justify-center">
+      <div className="text-center">
+        <h1 className="text-5xl font-bold">MercadoEmprende</h1>
+
+        <p className="mt-4 text-gray-500">Plataforma para emprendedores</p>
+      </div>
+    </main>
   )
 }
